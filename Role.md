@@ -1,3 +1,4 @@
+
 Roles define the capabilities and properties of [[Actor|Actors]]. Each role used by IMLUI is described using the following attributes:
 
 - __Title__: a short sentence, describing the role
