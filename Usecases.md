@@ -20,12 +20,12 @@ none
 
 ### Required steps <!-- omit in toc -->
 
-* [[Root_User]] connects to [[Host_machine]]
-* [[Root_User]] creates and/or configures [[Config_file]]
-* [[Root_User]] starts [[R]]
-* [[Root_User]] calls either `devtools::load_all()` or `library(imlui)` from [[R]] to load package `imlui`
+* [Root_User] connects to [[Host_machine]]
+* [Root_User] creates and/or configures [[Config_file]]
+* [Root_User] starts [[R]]
+* [Root_User] calls either `devtools::load_all()` or `library(imlui)` from [[R]] to load package `imlui`
 * [[R]] calls function `.onLoad`, which initializes [[penv]]
-* [[Root_User]] calls `serve_web_app()`
+* [Root_User] calls `serve_web_app()`
 * [[R]] calls function `shiny::runApp(web_app())`
     * [[R]] stores content of [[Config_file]] in [[penv#config_file]]
     * [[R]] stores connection to [[Database]] in [[penv#db]]
@@ -155,3 +155,19 @@ TODO
 ## Logout
 
 TODO
+
+
+<!-- Roles -->
+[User]: Roles#user
+[New_User]: Roles#new_user
+[Known_User]: Roles#known_user
+[Admin_User]: Roles#admin_user
+[Root_User]: Roles#root_user
+[Browser]: Roles#browser
+[Host_machine]: Roles#host_machine
+[Config_File]: Roles#config_file
+[R]: Roles#r
+[HTTPUV]: Roles#httpuv
+[Socket]: Roles#socket
+[Web_Socket]: Roles#web_socket
+[Database]: Roles#database
