@@ -2,7 +2,7 @@
 - [[Installation]]
 - [[Usage]]
 - User Manual
-  - Config Files
+  - [[Config Files]]
     - [[IMLUI_CACHE_DIR]]
     - [[IMLUI_CONFIG_DIR]]
     - [[IMLUI_CONFIG_FILE]]
