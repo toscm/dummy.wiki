@@ -1,0 +1,4 @@
+- __Title__: HTTPUV Webserver process
+- __Description__: The HTTPUV Webserver process started by [[R]]. Starting and stopping of HTTPUV is handled internally be shiny. For more details about HTTPUV see [github.com/rstudio/httpuv](https://github.com/rstudio/httpuv).
+- __Classes__: -
+- __Number__: 1

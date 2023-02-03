@@ -1,0 +1,4 @@
+- __Title__: Web socket
+- __Description__: The web socket used for communication between [[HTTPUV]] and [[Browser]]. Creation and deletion of this web socket is handled internally be [[HTTPUV]].
+- __Classes__: -
+- __Number__: #[[Web_Socket]] =  #[[Browser]]

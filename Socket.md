@@ -1,0 +1,4 @@
+- __Title__: Unix Domain Socket
+- __Description__: The Unix domain socket used for communication between the main [[R]] and [[HTTPUV]]. Creation and deletion of this socket is handled internally be shiny.
+- __Classes__: -
+- __Number__: 1

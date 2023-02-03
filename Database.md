@@ -1,0 +1,4 @@
+- __Title__: Database
+- __Description__: The Database used by imlui. Specified in [[Config_file]].
+- __Classes__: `DB`
+- __Number__: 1

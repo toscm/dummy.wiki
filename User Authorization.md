@@ -1,0 +1,28 @@
+### Internal User Authorization
+
+By default, user authorization, i.e. the management of user permissions, is handled by IMLUI directly. For information on how to configure an external identity provider as authorization source, please refer to section [[External User Authorization]]. IMLUI's internal authorization mechanism works as follows:
+
+1. For each user an entry is created in table `users`[^1] after the user's first login.
+2. Permission to access specific datasets/services, is stored as a property of the dataset/service in table `dataset_permissions`/`resource_permissions`[^2].
+
+Example: it is possible to grant `use`[^3] access for dataset `Lenz_2008_train` to groups `spang-lab-phd-students` and `spang-lab-master-students` and to grant `download` access to group `imlui-admins` and user `uid12345`.
+
+[^1]: Columns of table `users` are e.g. `user_id`, `google_id`, `github_id`, `email`, `password`, `group_ids` and `display_name`
+[^2]: Columns of table `dataset_permissions`/`resource_permissions` are e.g.`dataset_id`, `resource_id` and `permission_id`. Possible values for `permission_id` are: `list`, `view` and `download`.
+[^3]: Side-note: there is no `write` or `change` permissions, because datasets are immutable objects. If anything has to be changed, that new dataset must obtain a different ID.
+
+### External User Authorization
+
+IMLUI can be configured to use an external identity provider such as [auth.spang-lab.de](https://auth.spang-lab.de/) for authorization. This is implemented as follows: when user `uidX` logs in via identity provider `authY.com`, then
+
+1. All groups `G={g1, g2, ...}` assigned to `uidX` are retrieved from `authY.com`
+2. New rows
+   + `group_id=g1, user_id=uidX, granted_by=authY.com`
+   + `group_id=g2, user_id=uidX, granted_by=authY.com`
+   + `...`
+   are added to table `groups`, if they don't exist yet.
+3. All rows matching `group_id=.*, user_id=uidX, granted_by=authY.com` are retrieved from table `users`. If any `group_id` is found, that is no longer an element of `G`, those entries are removed.
+
+This way, access to resources can be given to groups defined by `authY.com` and whenever a user signs in via `authY.com` he automatically is added to those groups (or removed from them).
+
+To enable authorization via an external identity provider, login as admin and go to `Settings` > `Authorization` > `Enabled external authorization providers` and tick the checkbox of the external identity provider you want to enable.
