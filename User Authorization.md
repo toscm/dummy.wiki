@@ -1,6 +1,6 @@
 ### Internal User Authorization
 
-By default, user authorization, i.e. the management of user permissions, is handled by IMLUI directly. For information on how to configure an external identity provider as authorization source, please refer to section [[External User Authorization]]. IMLUI's internal authorization mechanism works as follows:
+By default, user authorization, i.e. the management of user permissions, is handled by IMLUI directly. For information on how to configure an external identity provider as authorization source, please refer to section [[#External User Authorization]]. IMLUI's internal authorization mechanism works as follows:
 
 1. For each user an entry is created in table `users`[^1] after the user's first login.
 2. Permission to access specific datasets/services, is stored as a property of the dataset/service in table `dataset_permissions`/`resource_permissions`[^2].
