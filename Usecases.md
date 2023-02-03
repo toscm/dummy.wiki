@@ -20,7 +20,7 @@ none
 
 ### Required steps <!-- omit in toc -->
 
-* [Root_User] connects to [[Host_machine]]
+* [Root_User] connects to [[Host-Machine]]
 * [Root_User] creates and/or configures [[Config_file]]
 * [Root_User] starts [[R]]
 * [Root_User] calls either `devtools::load_all()` or `library(imlui)` from [[R]] to load package `imlui`
@@ -164,7 +164,7 @@ TODO
 [Admin_User]: Roles#admin_user
 [Root_User]: Roles#root_user
 [Browser]: Roles#browser
-[Host_machine]: Roles#host_machine
+[Host-Machine]: Roles#Host-Machine
 [Config_File]: Roles#config_file
 [R]: Roles#r
 [HTTPUV]: Roles#httpuv

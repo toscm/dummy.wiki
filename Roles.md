@@ -9,7 +9,7 @@
   - [Admin\_User](#admin_user)
   - [Root\_User](#root_user)
   - [Browser](#browser)
-  - [Host\_machine](#host_machine)
+  - [Host-Machine](#host-machine)
   - [Config\_File](#config_file)
   - [R](#r)
   - [HTTPUV](#httpuv)
@@ -74,7 +74,7 @@ Then this should be interpreted as:
 ### Root_User
 
 1. Title: Local root user
-2. Description: A person with root access to [[#Host\_Machine]]
+2. Description: A person with root access to [[#Host-Machine]]
 3. Classes: -
 4. Number: `#Root_Users`
 
@@ -85,7 +85,7 @@ Then this should be interpreted as:
 3. Classes: -
 4. Number: `#Browsers`
 
-### Host_machine
+### Host-Machine
 
 1. Title: Host machine
 2. Description: Machine where the imlui app is started
@@ -95,7 +95,7 @@ Then this should be interpreted as:
 ### Config_File
 
 * __Title__: Config file
-* __Description__: IMLUI's config file. Must be located on [[Host_machine]], e.g. at `~/.config/imlui/imlui_config.yml`. For details see section [[IMLUI_CONFIG_FILE]].
+* __Description__: IMLUI's config file. Must be located on [[Host-Machine]], e.g. at `~/.config/imlui/imlui_config.yml`. For details see section [[IMLUI_CONFIG_FILE]].
 * __Classes__: `list`
 * __Number__: 1
 
