@@ -161,11 +161,11 @@ TODO
 [User]: Roles#user
 [New_User]: Roles#new_user
 [Known_User]: Roles#known_user
-[Admin_User]: Roles#admin_user
+[Admin-User]: Roles#Admin-User
 [Root_User]: Roles#root_user
 [Browser]: Roles#browser
 [Host-Machine]: Roles#Host-Machine
-[Config_File]: Roles#config_file
+[Config-File]: Roles#config_file
 [R]: Roles#r
 [HTTPUV]: Roles#httpuv
 [Socket]: Roles#socket

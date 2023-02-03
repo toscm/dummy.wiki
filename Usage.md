@@ -15,7 +15,7 @@ Congratulations! Now imlui is served on port 8080 of your local PC. That means, 
 library(imlui)
 # Option 1 (directly starts a webserver)
 # Option 2 (returns a shinyApp object that can be used with shinyserver)
-imlui::serve_web_app(port=8080, config_file=NULL, config_dir=NULL)
+imlui::serve_web_app(port=8080, Config-File=NULL, config_dir=NULL)
 ```
 
 ## Autostart

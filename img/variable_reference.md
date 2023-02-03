@@ -36,7 +36,7 @@
 
 * Title: IMLUI Config
 * Type: List
-* Description: Values read from `$IMLUI_CONFIG_FILE`, e.g. `~/.config/imlui/imlui_config.yml`.
+* Description: Values read from `$IMLUI_Config-File`, e.g. `~/.config/imlui/imlui_config.yml`.
 
 ### snr
 

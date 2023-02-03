@@ -6,11 +6,11 @@
   - [User](#user)
   - [New\_User](#new_user)
   - [Known\_User](#known_user)
-  - [Admin\_User](#admin_user)
+  - [Admin-User](#admin-user)
   - [Root\_User](#root_user)
   - [Browser](#browser)
   - [Host-Machine](#host-machine)
-  - [Config\_File](#config_file)
+  - [Config-File](#config-file)
   - [R](#r)
   - [HTTPUV](#httpuv)
   - [Socket](#socket)
@@ -19,7 +19,7 @@
 
 ## Overview
 
-Roles define the capabilities and properties of [[Actors|Actors]]. Each role used by IMLUI is described using the following attributes:
+Roles define the capabilities and properties of [[Actors]]. Each role used by IMLUI is described using the following attributes:
 
 - __Title__: a short sentence, describing the role
 - __Description__: at least one sentence, describing the role in more detail
@@ -33,13 +33,13 @@ Assuming the role *User* has the following properties
 * __Title__: App user
 * __Description__: A person who wants to user the app
 * __Classes__: `reactiveValues`
-* __Number__: *#User* = *#New_User* + *#Known_User* + *#Admin_User*
+* __Number__: *#User* = *#New_User* + *#Known_User* + *#Admin-User*
 
 Then this should be interpreted as:
 
 * Each actor with role *User* is a *App user*, i.e., *A person who wants to use the app*
 * Each *Users* is represented in code through objects of class `reactiveValues`
-* The amount of actors with role *User* is *#User*. This equals *#New_User* + *#Known_User* + *#Admin_User*.
+* The amount of actors with role *User* is *#User*. This equals *#New_User* + *#Known_User* + *#Admin-User*.
 
 ## Roles used by IMUI
 
@@ -48,7 +48,7 @@ Then this should be interpreted as:
 * __Title__: App user
 * __Description__: A person who wants to user the app
 * __Classes__: `reactiveValues`
-* __Number__: #[[User]] = #[[New_User]] + #[[Known_User]] + #[[Admin_User]]
+* __Number__: #[[User]] = #[[New_User]] + #[[Known_User]] + #[[Admin-User]]
 
 ### New_User
 
@@ -62,28 +62,28 @@ Then this should be interpreted as:
 1. Title: Known [app user](#user) without admin rights
 2. Description: A User with a corresponding entry in [Database](#database) who does not belong to group admin
 3. Classes: `reactiveValues`
-4. Number: `#Known_Users`
+4. Number: `#Known_User`
 
-### Admin_User
+### Admin-User
 
 1. Title: Known [app user](#user) with admin rights
 2. Description: A User with a corresponding entry in [Database](#database) who belongs to group admin
 3. Classes: `reactiveValues`
-4. Number: `#Admin_Users`
+4. Number: `#Admin-User`
 
 ### Root_User
 
 1. Title: Local root user
 2. Description: A person with root access to [[#Host-Machine]]
 3. Classes: -
-4. Number: `#Root_Users`
+4. Number: `#Root_User`
 
 ### Browser
 
 1. Title: Browser
 2. Description: Each BROWSER instance can be mapped to exactly one instance of User. In words: "Browser(i) is used by User(i)".
 3. Classes: -
-4. Number: `#Browsers`
+4. Number: `#Browser`
 
 ### Host-Machine
 
@@ -92,7 +92,7 @@ Then this should be interpreted as:
 3. Classes: -
 4. Number: 1
 
-### Config_File
+### Config-File
 
 * __Title__: Config file
 * __Description__: IMLUI's config file. Must be located on [[Host-Machine]], e.g. at `~/.config/imlui/imlui_config.yml`. For details see section [[IMLUI_CONFIG_FILE]].
