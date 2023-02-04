@@ -12,8 +12,9 @@
   - [[Roles]]
   - [[Usecases]]
   - [[UI Layout]]
-  - [[Function Reference]]
-  - [[penv]]
-  - [[ses]]
+  - [[Functions]]
+  - [[Modules]]
+  - [Process state](penv)
+  - [Session state](ses)
   - [[Notes]]
   - [[Ideas]]
