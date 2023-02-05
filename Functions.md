@@ -138,6 +138,8 @@
 
 ## app__serve
 
+Currently named `serve_web_app`.
+
 ## app__server
 
 ## app__ui

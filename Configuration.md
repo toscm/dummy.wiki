@@ -4,7 +4,7 @@ All configuration options for imlui live in a single yaml configuration file, ca
 
 `IMLUI_CONFIG_FILE` =
 
-1. `${config-file}` if parameter `Config-File` of function [[serve_web_app]] was specified and is not `NULL`,
+1. `${config-file}` if parameter `Config-File` of function [[Functions#app-serve]] was specified and is not `NULL`,
 2. `${IMLUI_CONFIG_FILE}`  if environment variable `IMLUI_CONFIG_FILE` exists and is not empty, else
 3. `${IMLUI_CONFIG_DIR}/imlui_config.yml` (see [[#IMLUI_CONFIG_DIR]] for calculation of)
 
@@ -16,7 +16,7 @@ The path of `IMLUI_CONFIG_DIR` is determined as follows:
 
 `IMLUI_CONFIG_DIR` =
 
-1. `${config-dir}` if parameter `config_dir` of function [[serve_web_app]] was specified and is not `NULL`,
+1. `${config-dir}` if parameter `config_dir` of function [[Functions#app-serve]] was specified and is not `NULL`,
 2. `${IMLUI_CONFIG_DIR>}` if environment variable `IMLUI_CONFIG_DIR` exists and is not empty, else
 3. `${XDG_CONFIG_HOME}/imlui` if environment variable `XDG_CONFIG_HOME` exists and is not empty, else
 4. `${HOME}/.config/imlui` if environment variable `HOME` exists and is not empty, else
