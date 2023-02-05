@@ -6,7 +6,7 @@ All configuration options for imlui live in a single yaml configuration file, ca
 
 1. `${config-file}` if parameter `config_file` of function [serve_web_app](https://github.com/toscm/imlui/blob/main/R/000_serve_web_app.R) was specified and is not `NULL`.
 2. `${IMLUI_CONFIG_FILE}`  if environment variable `IMLUI_CONFIG_FILE` exists and is not empty, else
-3. `${IMLUI_CONFIG_DIR}/imlui_config.yml` (see [[IMLUI_CONFIG_DIR|Configuration#IMLUI_CONFIG_DIR]] for details of how `IMLUI_CONFIG_DIR` is calculated)
+3. `${IMLUI_CONFIG_DIR}/imlui_config.yml` (see [IMLUI_CONFIG_DIR](#IMLUI_CONFIG_DIR) for details of how `IMLUI_CONFIG_DIR` is calculated)
 
 If multiple config files exist, only the first one is used. If no config file exists, `<IMLUI_PACKAGE_DIR>/assets/yml/imlui_config.yml` is copied to `<IMLUI_CONFIG_DIR>` and that path is used.
 
