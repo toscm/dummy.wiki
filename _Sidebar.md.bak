@@ -1,8 +1,8 @@
 - [[Home]]
-- [[Installation]]
-- [[Usage]]
 - User Manual
-  - [[Config Files]]
+  - [[Installation]]
+  - [[Usage]]
+  - [[Configuration]]
   - [[Data Storage]]
   - [[User Authentication]]
   - [[User Authorization]]
@@ -11,9 +11,9 @@
   - [[Actors]]
   - [[Roles]]
   - [[Usecases]]
-  - [[UI Layout]]
-  - [[Functions]]
+  - [[Layout]]
   - [[Modules]]
+  - [[Functions]]
   - [Process state](penv)
   - [Session state](ses)
   - [[Notes]]

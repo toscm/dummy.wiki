@@ -1,11 +1,11 @@
-## IMLUI_Config-File
+## IMLUI_CONFIG_FILE
 
-All configuration options for imlui live in a single yaml configuration file, called `IMLUI_Config-File`. It's path is determined as follows:
+All configuration options for imlui live in a single yaml configuration file, called `IMLUI_CONFIG_FILE`. It's path is determined as follows:
 
-`IMLUI_Config-File` =
+`IMLUI_CONFIG_FILE` =
 
 1. `${config-file}` if parameter `Config-File` of function [[serve_web_app]] was specified and is not `NULL`,
-2. `${IMLUI_Config-File}`  if environment variable `IMLUI_Config-File` exists and is not empty, else
+2. `${IMLUI_CONFIG_FILE}`  if environment variable `IMLUI_CONFIG_FILE` exists and is not empty, else
 3. `${IMLUI_CONFIG_DIR}/imlui_config.yml` (see [[#IMLUI_CONFIG_DIR]] for calculation of)
 
 If multiple config files exist, only the first one is used. If no config file exists, `<IMLUI_PACKAGE_DIR>/assets/yml/imlui_config.yml` is copied to `<IMLUI_CONFIG_DIR>` and that path is used.

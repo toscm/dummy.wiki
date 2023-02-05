@@ -1,4 +1,22 @@
-### Internal User Authorization
+## User Authentication
+
+IMLUI supports classic user/password authentication as well as authentication via [[OpenID Connect]] or plain [[OAuth2.0]], i.e. the option to sign in with Google/Github/Facebook etc. Currently supported authentication providers are:
+
+* [github.de](https://github.com/)
+
+Soon to be added Authentication providers are:
+
+* [auth.spang-lab.de](https://auth.spang-lab.de/)
+* [gitlab.spang-lab.de](https://gitlab.spang-lab.de/)
+* [github.de](https://github.com/)
+* [google.com](https://www.google.com/)
+* [facebook.com](https://www.facebook.com/)
+* [twitter.com](https://twitter.com/)
+
+Should you opt for authentication via [[OpenID Connect]], at least a unique ID will be retrieved from the respective identity provider. If available, your name, email and profile picture will be retrieved as well.
+
+
+## Internal User Authorization
 
 By default, user authorization, i.e. the management of user permissions, is handled by IMLUI directly. For information on how to configure an external identity provider as authorization source, please refer to section [[#External User Authorization]]. IMLUI's internal authorization mechanism works as follows:
 
@@ -11,7 +29,7 @@ Example: it is possible to grant `use`[^3] access for dataset `Lenz_2008_train` 
 [^2]: Columns of table `dataset_permissions`/`resource_permissions` are e.g.`dataset_id`, `resource_id` and `permission_id`. Possible values for `permission_id` are: `list`, `view` and `download`.
 [^3]: Side-note: there is no `write` or `change` permissions, because datasets are immutable objects. If anything has to be changed, that new dataset must obtain a different ID.
 
-### External User Authorization
+## External User Authorization
 
 IMLUI can be configured to use an external identity provider such as [auth.spang-lab.de](https://auth.spang-lab.de/) for authorization. This is implemented as follows: when user `uidX` logs in via identity provider `authY.com`, then
 

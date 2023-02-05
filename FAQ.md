@@ -13,8 +13,8 @@ If a user logs in via different authentication mechanisms, e.g. once via *Sign i
 
 ## What happens when the imlui server is started?
 
-TODO
+🛠️TODO
 
 ## What happens when a user connects to the imlui server?
 
-TODO
+🛠️TODO

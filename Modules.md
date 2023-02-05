@@ -1,3 +1,9 @@
+**⚠️Technical section**: this file is only relevant for IMLUI developers and people that want to understand the internal details of IMLUI.
+
+**🛠️TODO**: generate this whole file completely automatically from code.
+
+## Table of Contents <!-- omit in toc -->
+
 - [app](#app)
 - [browser](#browser)
 - [cli](#cli)
@@ -28,8 +34,6 @@
   - [ui\_\_tab\_datasets](#ui__tab_datasets)
 - [util](#util)
 
-**TODO**: generate this whole file completely automatically from code.
-
 ## app
 
 ## browser
@@ -44,14 +48,14 @@
 
 ## hndl
 
-In *shiny* there are two ways to implement reactivity: *observers* and *reactive expressions*. In contrast to to reactive expressions, observer do not return any values and therefore do not cache their return values. Also, observers are immediately executed, as soon as their dependencies change. Reactives are executed only when their return value is used. There is no clear-cut decision boundary of when to prefer one method over the other, but as a rule of thumb I'm going to do it as follows: everything that writes to `output` should be a reactive expression. Everything that stores a state (in [[ses]] or [[penv]]) should be an observer. Everything in between can be either one, although *button-press-actions* and *one-time-startup-actions* should (almost certainly) be implemented as observers.
+In *shiny* there are two ways to implement reactivity: *observers* and *reactive expressions*. In contrast to to reactive expressions, observer do not return any values and therefore do not cache their return values. Also, observers are immediately executed, as soon as their dependencies change. Reactives are executed only when their return value is used. There is no clear-cut decision boundary of when to prefer one method over the other, but as a rule of thumb I'm going to do it as follows: everything that writes to `output` should be a reactive expression. Everything that stores a state in [[State#ses$rv]] should be an observer. Everything in between can be either one, although *button-press-actions* and *one-time-startup-actions* should (almost certainly) be implemented as observers.
 
 ### hndl__sys
 
 Functions to be run on system events, such as `session_end` or `bookmarked`:
 
 * `hndl__sys__exit` (previously `act_store_appstate`)
-* `hdnl__sys__bookmarked` (currently not existing, as `shiny::updateQueryString` is called directly)
+* `hndl__sys__bookmarked` (currently not existing, as `shiny::updateQueryString` is called directly)
 
 ### hndl__oauth
 

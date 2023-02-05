@@ -2,19 +2,19 @@
 
 - [Overview](#overview)
 - [Example](#example)
-- [Roles used by IMUI](#roles-used-by-imui)
+- [Roles used by IMLUI](#roles-used-by-imlui)
   - [User](#user)
-  - [New\_User](#new_user)
-  - [Known\_User](#known_user)
+  - [New-User](#new-user)
+  - [Known-User](#known-user)
   - [Admin-User](#admin-user)
-  - [Root\_User](#root_user)
+  - [Root-User](#root-user)
   - [Browser](#browser)
   - [Host-Machine](#host-machine)
   - [Config-File](#config-file)
   - [R](#r)
   - [HTTPUV](#httpuv)
   - [Socket](#socket)
-  - [Web\_Socket](#web_socket)
+  - [Web-Socket](#web-socket)
   - [Database](#database)
 
 ## Overview
@@ -33,36 +33,36 @@ Assuming the role *User* has the following properties
 * __Title__: App user
 * __Description__: A person who wants to user the app
 * __Classes__: `reactiveValues`
-* __Number__: *#User* = *#New_User* + *#Known_User* + *#Admin-User*
+* __Number__: *#User* = *#New-User* + *#Known-User* + *#Admin-User*
 
 Then this should be interpreted as:
 
 * Each actor with role *User* is a *App user*, i.e., *A person who wants to use the app*
 * Each *Users* is represented in code through objects of class `reactiveValues`
-* The amount of actors with role *User* is *#User*. This equals *#New_User* + *#Known_User* + *#Admin-User*.
+* The amount of actors with role *User* is *#User*. This equals *#New-User* + *#Known-User* + *#Admin-User*.
 
-## Roles used by IMUI
+## Roles used by IMLUI
 
 ### User
 
 * __Title__: App user
 * __Description__: A person who wants to user the app
 * __Classes__: `reactiveValues`
-* __Number__: #[[User]] = #[[New_User]] + #[[Known_User]] + #[[Admin-User]]
+* __Number__: #[[#User]] = #[[#New-User]] + #[[#Known-User]] + #[[#Admin-User]]
 
-### New_User
+### New-User
 
 1. Title: New/unknown [app user](#user).
 2. Description: A User without a corresponding entry in [Database](#database)
 3. Classes: `reactiveValues`
-4. Number: `#New_User`
+4. Number: `#New-User`
 
-### Known_User
+### Known-User
 
 1. Title: Known [app user](#user) without admin rights
 2. Description: A User with a corresponding entry in [Database](#database) who does not belong to group admin
 3. Classes: `reactiveValues`
-4. Number: `#Known_User`
+4. Number: `#Known-User`
 
 ### Admin-User
 
@@ -71,12 +71,12 @@ Then this should be interpreted as:
 3. Classes: `reactiveValues`
 4. Number: `#Admin-User`
 
-### Root_User
+### Root-User
 
 1. Title: Local root user
 2. Description: A person with root access to [[#Host-Machine]]
 3. Classes: -
-4. Number: `#Root_User`
+4. Number: `#Root-User`
 
 ### Browser
 
@@ -95,7 +95,7 @@ Then this should be interpreted as:
 ### Config-File
 
 * __Title__: Config file
-* __Description__: IMLUI's config file. Must be located on [[Host-Machine]], e.g. at `~/.config/imlui/imlui_config.yml`. For details see section [[IMLUI_CONFIG_FILE]].
+* __Description__: IMLUI's config file. Must be located on [[#Host-Machine]], e.g. at `~/.config/imlui/imlui_config.yml`. For details see section [[Configuration#IMLUI_CONFIG_FILE]].
 * __Classes__: `list`
 * __Number__: 1
 
@@ -116,16 +116,16 @@ Then this should be interpreted as:
 ### Socket
 
 - __Title__: Unix Domain Socket
-- __Description__: The Unix domain socket used for communication between the main [[R]] and [[HTTPUV]]. Creation and deletion of this socket is handled internally be shiny.
+- __Description__: The Unix domain socket used for communication between the main [[R]] and [[#HTTPUV]]. Creation and deletion of this socket is handled internally be shiny.
 - __Classes__: -
 - __Number__: 1
 
-### Web_Socket
+### Web-Socket
 
 - __Title__: Web socket
-- __Description__: The web socket used for communication between [[HTTPUV]] and [[Browser]]. Creation and deletion of this web socket is handled internally be [[HTTPUV]].
+- __Description__: The web socket used for communication between [[#HTTPUV]] and [[Browser]]. Creation and deletion of this web socket is handled internally be [[#HTTPUV]].
 - __Classes__: -
-- __Number__: #[[Web_Socket]] =  #[[Browser]]
+- __Number__: #[[Web-Socket]] =  #[[Browser]]
 
 ### Database
 
@@ -133,3 +133,4 @@ Then this should be interpreted as:
 - __Description__: The Database used by imlui. Specified in [[Config_file]].
 - __Classes__: `DB`
 - __Number__: 1
+

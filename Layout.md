@@ -1,10 +1,20 @@
-## Overview
-
 The UI is build from 4 main components: [[#Navbar]], [[#Tabset]], [[#Breadcrumbbar]] and [[#Footer]]. Those components are arranged in the following structure:
 
 <a href="img/UI_Layout.excalidraw.svg"><img src="img/UI_Layout.excalidraw.svg" height="200px"></a>
 
 The Tabset contains all [[#Tabs]] that exist in IMLUI, however, by default only the [[#Home-Tab]] is visible. Both, Navbar and Footer contain links, which, whenever clicked, hide the currently displayed Tab and instead make the linked Tab visible. Whenever a new Tab becomes visible, the Breadcrumbbar is updated automatically, to reflect the current position in the [[#Tabset-Hierarchy]].
+
+**🛠️TODO**: fill out remaining sections
+
+## Table of Contents <!-- omit in toc -->
+
+- [Tabset](#tabset)
+- [Navbar](#navbar)
+- [Breadcrumbbar](#breadcrumbbar)
+- [Footer](#footer)
+- [Tabs](#tabs)
+- [Tabset-Hierarchy](#tabset-hierarchy)
+- [Principles](#principles)
 
 ## Tabset
 
@@ -45,7 +55,7 @@ The Tabset contains all [[#Tabs]] that exist in IMLUI, however, by default only 
     + Carousel of DLBCL, machine learning, etc. and overlay text "Predict, Compare, Explain - use machine learning methods to make prediction for DLBLC. Accompanied with intuitive visualizations and explanations". Figure caption should contain links to "Predict", "Compare", "Explain".
     + Page Header with
       + a tagline (h1): "Making machine learning interpretable"
-      + a welcome blurb (h2), i.e., a terse description of the site, displayed in a prominent block on the Home page: "imlui provides a grafical user interface to apply and explain machine learning methods to diffuse large b-cell (DLBCL) data"
+      + a welcome blurb (h2), i.e., a terse description of the site, displayed in a prominent block on the Home page: "imlui provides a graphical user interface to apply and explain machine learning methods to diffuse large b-cell (DLBCL) data"
       + learn more content, i.e., multiple images or videos with short texts like
         + VID: "Short introduction video explaining how to get the most out of the IML UI for DLBCL."
         + IMG: "Multiple models on the same set of samples."
@@ -70,4 +80,3 @@ The above principles are inspired by / derived from the direct citations of the 
   - *Eliminate distractions*
   - *Format content to support scanning*
 + *Eye-tracking studies of Web page scanning suggest that users decide very quickly in their initial glances which parts of the page are likely to have useful information and then rarely look at the other parts - almost as though they weren't there. (Banner blindness - the ability of users to completely ignore areas they think will contain ads - is just the extreme case.)*
-

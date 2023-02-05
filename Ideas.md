@@ -1,13 +1,13 @@
 ## High performance Architecture
 
-1. Seperate UI `imlui-js` with [webhooks](https://zapier.com/blog/what-are-webhooks/) programmed in React Tailwind or similar and hosted via `webpack-cli serve --mode=production` or similar, implementing the following logic:
+1. Separate UI `imlui-js` with [webhooks](https://zapier.com/blog/what-are-webhooks/) programmed in React Tailwind or similar and hosted via `webpack-cli serve --mode=production` or similar, implementing the following logic:
    1. If neither session-token-cookie nor access-token-cookie is present send `GET start-r-session` to backend server and display "Connecting to IMLUI Server ..." or something
-   2. After session-token is retrieved, store session-token as cookie. Now user can interact with the API as unauthenticaed user or he can authenticate himself via `GET access-token ? username=x & password=y`. In that case
+   2. After session-token is retrieved, store session-token as cookie. Now user can interact with the API as unauthenticated user or he can authenticate himself via `GET access-token ? username=x & password=y`. In that case
       1. The retrieved access-token is stored as cookie.
-      2. The latest appstate of that user (URL encoded) is retrieved with `GET app-state`
+      2. The latest app-state of that user (URL encoded) is retrieved with `GET app-state`
       3. The private plus the personal `session-process`.
       4. TO BE CONTINUED
-2. Seperate backend `imlservr`, programmed with R `plumber`, `breakr` or [fiery](https://fiery.data-imaginist.com/index.html) OR seperate backend `imlservjs` programmed in Type-/Javascript, implementing the following API:
+2. Separate backend `imlserver`, programmed with R `plumber`, `breakr` or [fiery](https://fiery.data-imaginist.com/index.html) OR separate backend `imlservjs` programmed in Type-/Javascript, implementing the following API:
    1. `GET start-session"` --> starts new R process which listens on `"https://.../<session-token>"` for commands and returns session-token (to be stored as cookie)
    2. `GET stop-session ? session-token=<session-token>"` --> stops the R process (automatically called when browser session, i.e., tab, is closed)
    3. `GET login ? username=asdf & password=qwer"` --> returns access_token (to be stored as cookie)
