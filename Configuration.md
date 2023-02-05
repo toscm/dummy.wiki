@@ -27,10 +27,10 @@ The path of `IMLUI_CONFIG_DIR` is determined as follows:
 
 This folder is used by imlui to store temporary files, such as images displayed to the user. It's path is determined as follows:
 
-TODO
+**🛠️TODO**
 
 ## IMLUI_PACKAGE_DIR
 
 The path of `IMLUI_PACKAGE_DIR` depends on the system defaults and parameters handed over to `devtools::install()` / `install.packages()` during [[Installation]].
 
-TODO
+**🛠️TODO**

@@ -118,7 +118,7 @@ Try every combination of A and B, where
 * [[Actors#R]] fills `rv$user` with user information from [Database](#database) based on `ses$rv$user$id` (`hndl_sc_auth_completed`)
 * [[Actors#R]] executes `insertUI` to display the actual Landing Page (`hndl_sc_auth_completed`)
 
-TODO
+**🛠️TODO**
 
 ## Login via UID and PW
 
@@ -130,28 +130,28 @@ TODO
 
 ## Login via UID and PW
 
-TODO
+**🛠️TODO**
 
 ## Login via OAuth2.0
 
-TODO
+**🛠️TODO**
 
 ## Visualize Datasets
 
-TODO
+**🛠️TODO**
 
 ## Upload new Data
 
-TODO
+**🛠️TODO**
 
 ## Configure User Settings
 
-TODO
+**🛠️TODO**
 
 ## Configure App Settings
 
-TODO
+**🛠️TODO**
 
 ## Logout
 
-TODO
+**🛠️TODO**

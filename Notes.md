@@ -40,7 +40,7 @@ __Problem 3__: file changes within __R__ cause the session to reload, but the ch
 * <https://github.com/ThinkR-open/golem/issues/263>
 * <https://github.com/vreederene-90/autoreload.fix>
 
-The reason is, that the return value of the function sourcing the `R/*` files and `app.R` is cached based on the timestamp of `app.R`. In the code of the corresponding function (`shinyAppDir_appR`), there is even an open TODO, saying "TODO: we should support hot reloading on R/*.R changes."
+The reason is, that the return value of the function sourcing the `R/*` files and `app.R` is cached based on the timestamp of `app.R`. In the code of the corresponding function (`shinyAppDir_appR`), there is even an open **🛠️TODO**, saying "**🛠️TODO**: we should support hot reloading on R/*.R changes."
 
 Detailed Code analysis: the following describes what happens, when `shiny::runApp(<some_dir>)` is called, starting from line `appParts <- as.shiny.appobj(appDir)` of function `runApp` from file `runApp.R`.
 
