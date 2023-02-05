@@ -4,8 +4,7 @@
   - [[Usage]]
   - [[Configuration]]
   - [[Data Storage]]
-  - [[User Authentication]]
-  - [[User Authorization]]
+  - [[Authentication]]
   - [[FAQ]]
 - Technical Manual
   - [[Actors]]
@@ -14,7 +13,6 @@
   - [[Layout]]
   - [[Modules]]
   - [[Functions]]
-  - [Process state](penv)
-  - [Session state](ses)
+  - [[State]]
   - [[Notes]]
   - [[Ideas]]
