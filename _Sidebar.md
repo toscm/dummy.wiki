@@ -12,7 +12,6 @@
   - [[Usecases]]
   - [[Layout]]
   - [[Modules]]
-  - [[Functions]]
   - [[State]]
   - [[Notes]]
   - [[Ideas]]
