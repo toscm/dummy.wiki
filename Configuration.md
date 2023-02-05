@@ -4,7 +4,7 @@ All configuration options for imlui live in a single yaml configuration file, ca
 
 `IMLUI_CONFIG_FILE` =
 
-1. `${config-file}` if parameter `Config-File` of function [[Functions#app-serve]] was specified and is not `NULL`,
+1. `${config-file}` if parameter `Config-File` of function [app__serve](Functions#app__serve) was specified and is not `NULL`,
 2. `${IMLUI_CONFIG_FILE}`  if environment variable `IMLUI_CONFIG_FILE` exists and is not empty, else
 3. `${IMLUI_CONFIG_DIR}/imlui_config.yml` (see [[#IMLUI_CONFIG_DIR]] for calculation of)
 
