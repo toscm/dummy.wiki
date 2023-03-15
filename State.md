@@ -1,66 +1,59 @@
-# Program State
+The IMLUI backend consists of a HTTPUV webserver that talks with a single R process. Whenever a user visits the IMLUI website the following (roughly) happens:
 
-- [penv](#penv)
-  - [penv$datasets](#penvdatasets)
-  - [penv$db](#penvdb)
-  - [penv$sctr](#penvsctr)
-  - [penv$imlui\_config](#penvimlui_config)
-- [ses](#ses)
-  - [ses$input](#sesinput)
-  - [ses$output](#sesoutput)
-  - [ses$session](#sessession)
-  - [ses$const](#sesconst)
-  - [ses$rv](#sesrv)
-  - [ses$r](#sesr)
+1. The HTTPUV webserver returns an HTML page with no visible content, but some javascript code that gets executed by the user's browser
+2. The javascript code makes the user's browser establish a Websocket connection with the HTTPUV webserver
+3. The HTTPUV webserver sends information about that new connection to the R process and depending on the R response from the R process, sends further instructions to the browser (e.g. to display some figures)
 
-## penv
+This whole procedure is explained in detail in [[Usecases#Connect to Web App]]. The relevant part for this chapter is the following: the R process that is responsible for the communication with every user, runs continuously in the background and keeps information about each connection (called *session* in the following) as well as some session-independent information, e.g. the number of currently open sessions, recently accessed datasets, etc. The session-independent information (hereafter called process information) is stored in object `penv`, which gets initialized only once when the R process is started. The session information is stored in an object `ses`, which is initialized once for each new session. Both, `penv` and `ses` are described in the following subsections.
 
-Object `penv` is used by [[Roles#R]] to store process wide states. It is of type `environment` and gets initialized during package loading in function `.onLoad()`. It contains the following members:
+# penv
 
-### penv$datasets
+Object `penv` is used by [[Roles#R]] to store process wide states. It is of type `environment` and gets initialized during package loading in function `.onLoad()`. It contains the following elements:
+
+## penv$datasets
 
 Object of type `list`, class `c("cache_mem", "cachem")`. Used only be by function `getdata()`.
 
-### penv$db
+## penv$db
 
 Object of type `list` class `DB` used for interacting with [[Database]]. Initialized in function `init_server_data()`.
 
-### penv$sctr
+## penv$sctr
 
 Object of type `integer`, class `integer` used for counting and identifying currently active session.
 
-### penv$imlui_config
+## penv$imlui_config
 
 🛠️TODO
 
-## ses
+# ses
 
 * Type: `environment`.
 * Name: Session environment.
 * Description: Contains all data specific for a single user session. Initialized in `server()` by calling `init_server_data()`. Updated by almost every other function during a user session. For details see below.
 
-### ses$input
+## ses$input
 
 *reactiveValues*. Populated by `shiny::runApp` based on messages from browser via websocket and passed as readonly object to `server`.
 
 - `dim`: *2 dimensional numeric vector*. Contains width and height of HTML body.
 
-### ses$output
+## ses$output
 
 *reactiveValues object*. Populated by `server` and passed as readonly object to `shiny::runApp` where it (potentially) triggers messages via websocket to browser.
 
-### ses$session
+## ses$session
 
 *ShinySession object*. Populated by `shiny::runApp` based on messages from browser via websocket and passed as readonly object to `server`.
 
 - `clientData`: *reactiveValues object*.
 - `token`: randomly generated token of length 32, that is guaranteed to be unique for each session
 
-### ses$const
+## ses$const
 
 *list*. Values constant for a single session, like `url_hostname`, `url_port` determined at runtime after server has started.
 
-### ses$rv
+## ses$rv
 
 *reactiveValues object*.
 
@@ -77,7 +70,7 @@ Object of type `integer`, class `integer` used for counting and identifying curr
   - `spanglab_auth_id`:
 - `db`: *list of dataframes*. Each dataframe corresponds to a table in imlui_DB.
 
-### ses$r
+## ses$r
 
 *list of reactives and other lists*.
 

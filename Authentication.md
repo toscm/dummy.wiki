@@ -15,7 +15,6 @@ Soon to be added Authentication providers are:
 
 Should you opt for authentication via [[OpenID Connect]], at least a unique ID will be retrieved from the respective identity provider. If available, your name, email and profile picture will be retrieved as well.
 
-
 ## Internal User Authorization
 
 By default, user authorization, i.e. the management of user permissions, is handled by IMLUI directly. For information on how to configure an external identity provider as authorization source, please refer to section [[#External User Authorization]]. IMLUI's internal authorization mechanism works as follows:
