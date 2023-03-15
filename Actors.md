@@ -1,55 +1,37 @@
-In this manual, the word Actor will be used in the following sense: an actor can be anything that is relevant for the program flow, e.g. a person, a file, a database or a process. Every Actor has a [[Roles]], which defines its capabilities and properties.
+In this manual, the word *actor* will be used in the following sense: an actor can be anything that is relevant for the program flow, e.g. a person, a file, a database or a process. Every actor has a [role](#roles), which defines its capabilities and properties.
 
-**🛠️TODO**: Add info for actors.
+# Roles
 
-## User-U
+Roles define the capabilities and properties of [[Actors]]. If a role is embodied by multiple actors, the corresponding actor names will be `<role>_<ID>`. If a role is embodied by a single actor only, actor-name and role-name will be equal. This scheme makes it easy to infer the role of any actor directly from its name.
 
-A user with role [[Roles#User]]
+# Example: roles with multiple actors
 
-## New-User-N
+There might be multiple actors with role `Admin-User`. In this case the actors will have names like as `Admin-User-X` and `Admin-User-Y`.
 
-A user with role [[Roles#New-User]]
+# Example: roles with a single actor
 
-## Known-User-K
+There is only actor with role `Host-Machine`, i.e. the corresponding actors' name is also `Host-Machine`.
 
-A user with role [[Roles#Known-User]]
+# Description of role attributes
 
-## Admin-User-A
+Each role used by IMLUI is described in the following subsections using the attributes:
 
-A user with role [[Roles#Admin-User]]
+- __Title__: a short sentence, describing the role
+- __Description__: at least one sentence, describing the role in more detail
+- __Classes__: a comma separated list of single words, denoting the classes of the objects that are used in the program code to represent / interact-with that Actor. If an Actor is modeled / represented through multiple objects with different classes, *classes* is a list. If an Actor is not modeled / represented in the code at all, *classes* is omitted.
+- __Number__: a mathematical expression describing the amount of actors possessing the role. The expression can consist of integers and variables representing integers. Variables have the format `#<role>` where `<role>` can be any other existing role.
 
-## Root-User-R
+# Example: attributes
 
-A user with role [[Roles#Root-User]]
+Assuming the role *User* has the following properties
 
-## Browser-B
+* __Title__: App user
+* __Description__: A person who wants to user the app
+* __Classes__: `reactiveValues`
+* __Number__: *#User* = *#New-User* + *#Known-User* + *#Admin-User*
 
-A browser used by any user, e.g. [[#User-U]], to connect to [[#HTTPUV]].
+Then this should be interpreted as:
 
-## Host-Machine
-
-The [[Roles#Host-Machine]] used to IMLUI.
-
-## Config-File
-
-The [[Roles#Config-File]] used by IMLUI.
-
-## R
-
-A user with role [[Roles#R
-
-## HTTPUV
-
-A user with role [[Roles#HTTPUV
-
-## Socket
-
-A user with role [[Roles#Socket
-
-## Web-Socket
-
-A user with role [[Roles#Web-Socket
-
-## Database
-
-A user with role [[Roles#Database
+* Each actor with role *User* is a *App user*, i.e., *A person who wants to use the app*
+* Each *Users* is represented in code through objects of class `reactiveValues`
+* The amount of actors with role *User* is *#User*. This equals *#New-User* + *#Known-User* + *#Admin-User*.

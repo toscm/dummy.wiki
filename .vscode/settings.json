@@ -63,6 +63,7 @@
     "hndl",
     "hosters",
     "Hostmachine",
+    "httpuv",
     "HTTPUV",
     "imlserver",
     "imlservjs",
