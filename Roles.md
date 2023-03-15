@@ -1,18 +1,14 @@
-In this manual, the word *actor* will be used in the following sense: an actor can be anything that is relevant for the program flow, e.g. a person, a file, a database or a process. Every actor has a [role](#roles), which defines its capabilities and properties.
-
-# Roles
-
-Roles define the capabilities and properties of [[Actors]]. If a role is embodied by multiple actors, the corresponding actor names will be `<role>_<ID>`. If a role is embodied by a single actor only, actor-name and role-name will be equal. This scheme makes it easy to infer the role of any actor directly from its name.
+Roles define the capabilities and properties of Actors. Actors are used for the description of [[#Usecases]] for IMLUI and can be anything that is relevant for the program flow, e.g. a person, a file, a database or a process. If a role is embodied by multiple actors, the corresponding actor names will be `<role>_<ID>`. If a role is embodied by a single actor only, actor-name and role-name will be equal. This scheme makes it easy to infer the role of any actor directly from its name.
 
 # Example: roles with multiple actors
 
-There might be multiple actors with role `Admin-User`. In this case the actors will have names like as `Admin-User-X` and `Admin-User-Y`.
+There are multiple actors with role `User`. In this case the actors have names like as `User-X` and `User-Y`.
 
 # Example: roles with a single actor
 
-There is only actor with role `Host-Machine`, i.e. the corresponding actors' name is also `Host-Machine`.
+There is only actor with role `Host-Machine`, i.e. the corresponding actor's name is also `Host-Machine`.
 
-# Description of role attributes
+# Attributes
 
 Each role used by IMLUI is described in the following subsections using the attributes:
 

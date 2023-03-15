@@ -157,16 +157,16 @@ Try every combination of A and B, where
 **🛠️TODO**
 
 <!-- Links -->
-[User-U]: Actors#User
-[New-User-N]: Actors#New-User
-[Known-User-K]: Actors#Known-User
-[Admin-User-A]: Actors#Admin-User
-[Root-User-R]: Actors#Root-User
-[Browser-B]: Actors#Browser
-[Host-Machine]: Actors#Host-Machine
-[Config-File]: Actors#Config-File
-[R]: Actors#R
-[HTTPUV]: Actors#HTTPUV
-[Socket]: Actors#Socket
-[Web-Socket]: Actors#Web
-[Database]: Actors#Database
+[User-U]: Roles#User
+[New-User-N]: Roles#New-User
+[Known-User-K]: Roles#Known-User
+[Admin-User-A]: Roles#Admin-User
+[Root-User-R]: Roles#Root-User
+[Browser-B]: Roles#Browser
+[Host-Machine]: Roles#Host-Machine
+[Config-File]: Roles#Config-File
+[R]: Roles#R
+[HTTPUV]: Roles#HTTPUV
+[Socket]: Roles#Socket
+[Web-Socket]: Roles#Web
+[Database]: Roles#Database

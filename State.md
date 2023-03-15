@@ -15,7 +15,7 @@
 
 ## penv
 
-Object `penv` is used by [[Actors#R]] to store process wide states. It is of type `environment` and gets initialized during package loading in function `.onLoad()`. It contains the following members:
+Object `penv` is used by [[Roles#R]] to store process wide states. It is of type `environment` and gets initialized during package loading in function `.onLoad()`. It contains the following members:
 
 ### penv$datasets
 
