@@ -1,14 +1,16 @@
+# Steps
+
 Installation of imlui consists of the following steps steps:
 
 1. Install [R](https://cran.r-project.org/)
 2. Linux/MacOS only: install the dependencies listed in [Dependencies](#dependencies)
-3. Install imlui by entering the following commands in an R session:
+3. Install the imlui R package by entering the following commands in an interactive R session:
    ```R
    install.packages("devtools")
    devtools::install_github(repo = "toscm/imlui")
    ```
 
-See [[Usage]] for details on how to start the IMLUI webapp after Installation.
+For details on how to start the IMLUI webapp after Installation see [[Usage]].
 
 # Dependencies
 
@@ -20,7 +22,7 @@ Installation of imlui requires a minimal set of libraries to be available on you
 
 The required set of installation commands for each package manager is shown in the following:
 
-```sh
+```bash
 # deb
 sudo apt update
 sudo apt install -y libpq-dev libssl-dev libsodium-dev
