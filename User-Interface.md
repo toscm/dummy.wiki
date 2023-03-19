@@ -1,32 +1,32 @@
 # Layout
 
-IMLUI's UI is build from 4 main components: a [[#Navbar]], a [[#Tabset]], a [[#Breadcrumbbar]] and a [[#Footer]]. Those components are arranged in the following structure:
+IMLUI's UI is build from 4 main components: a [Navbar](#navbar), a [Tabset](#tabset), a [Breadcrumbbar](#breadcrumbbar) and a [Footer](#footer). Those components are arranged in the following structure:
 
 <a href="img/UI_Layout.excalidraw.svg"><img src="img/UI_Layout.excalidraw.svg" height="200px"></a>
 
 The Tabset contains all [Tabs](#tab) that exist in IMLUI, however, by default only the [Home Tab](#home) is visible. Both, Navbar and Footer contain links, which, whenever clicked, hide the currently displayed Tab and instead make the linked Tab visible. Whenever a new Tab becomes visible, the Breadcrumbbar is updated automatically, to reflect the current position of the active element of the Navbar.
 
-## Tabset<!-- omit in toc -->
+## Tabset
 
 🛠️TODO
 
-## Navbar<!-- omit in toc -->
+## Navbar
 
 🛠️TODO
 
-## Breadcrumbbar<!-- omit in toc -->
+## Breadcrumbbar
 
 🛠️TODO
 
-## Footer<!-- omit in toc -->
+## Footer
 
 🛠️TODO
 
-## Tab<!-- omit in toc -->
+## Tab
 
 🛠️TODO
 
-### Home<!-- omit in toc -->
+### Home
 
 Ideas for Home Tab Content:
 
@@ -47,7 +47,7 @@ There is one guiding principle, directly taken from [Krug, 2014], that was used 
 
 This single principle can be refined into a set of more specialized, directly applicable princpls, wich are stated in section [Krug Principles]:
 
-## Krug Principles<!-- omit in toc -->
+## Krug Principles
 
 All principles stated below are inspired by the book "Don't make me think" from [Krug, 2014]. A selection of particularly interesting statements is listed additionally as direct quotes in section [Krug Quotes].
 
@@ -72,7 +72,7 @@ All principles stated below are inspired by the book "Don't make me think" from 
    5. Where do I start?
 10. The site should work on all common devices, i.e. Smartphones, Tablets and Monitors.
 
-## Krug Quotes<!-- omit in toc -->
+## Krug Quotes
 
 Below you can find a selection of interesting statements from [Krug, 2014]. Direct quotes are denoted by *italic text*.
 

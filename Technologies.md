@@ -16,7 +16,7 @@ OpenID Connect provides several benefits, including improved security and user e
 
 Shinyserver is a program for automatic hosting of [Shiny](https://shiny.rstudio.com/) apps. It is developed at [github.com/rstudio/shiny-server](https://github.com/rstudio/shiny-server) and the documentation can be accessed at [docs.posit.co/shiny-server/](https://docs.posit.co/shiny-server/).
 
-## Shinyserver Config File<!-- omit in toc -->
+## Shinyserver Config File
 
 `/etc/shiny-server/shiny-server.conf`
 
@@ -41,7 +41,7 @@ server {
 }
 ```
 
-## Shinyserver Log File<!-- omit in toc -->
+## Shinyserver Log File
 
 * `/var/log/shiny-server.log`: contains information related to [Shinyserver] itself, rather than a particular Shiny application
 * `/var/log/shiny-server/`: contains information for each R Shiny process for location blocks configured as `app_dir` or `site_dir` (see [Config File](#config-file))
@@ -49,7 +49,7 @@ server {
 
 Source: <https://docs.posit.co/shiny-server/#logging-and-analytics>
 
-## Host apps from HOME<!-- omit in toc -->
+## Host apps from HOME
 
 Add a location configured as `user_dirs` to the server block in the [Config File](#config-file)
 
@@ -78,7 +78,7 @@ Now you should be able to access any app hosted from `/home/<user>/ShinyApps/<ap
 
 NGINX (pronounced "engine x") is a web server that can also be used as a reverse proxy, load balancer, mail proxy and HTTP cache (source: [Wikipedia](https://en.wikipedia.org/wiki/Nginx)). There are two versions os NGINX, a paid version called *NGINX Plus* and an open source version called *NGINX Open Source*. Whenever we talk about NGINX in the following, we mean the Open Source version. NGINX is developed at [hg.nginx.org/nginx](http://hg.nginx.org/nginx/) and the documentation can be accessed at [docs.nginx.com](https://docs.nginx.com/).
 
-## Nginx Config File<!-- omit in toc -->
+## Nginx Config File
 
 Use command `sudo nginx -t` to test the configuration file and print it's path. On Ubuntu 22.4 it's located at `/etc/nginx/nginx.conf`. The default config should look approximately like this:
 
@@ -106,7 +106,7 @@ http {
 }
 ```
 
-## Nginx SSL Encryption<!-- omit in toc -->
+## Nginx SSL Encryption
 
 To enable SSL Encryption for any domain, just follow the instructions at [letsencrypt.org/getting-started](https://letsencrypt.org/getting-started/).
 
