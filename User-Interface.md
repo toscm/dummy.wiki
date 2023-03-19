@@ -4,7 +4,7 @@ IMLUI's UI is build from 4 main components: a [Navbar](#navbar), a [Tabset](#tab
 
 <a href="img/UI_Layout.excalidraw.svg"><img src="img/UI_Layout.excalidraw.svg" height="200px"></a>
 
-The Tabset contains all [Tabs](#tab) that exist in IMLUI, however, by default only the [Home Tab](#home) is visible. Both, Navbar and Footer contain links, which, whenever clicked, hide the currently displayed Tab and instead make the linked Tab visible. Whenever a new Tab becomes visible, the Breadcrumbbar is updated automatically, to reflect the current position of the active element of the Navbar.
+The Tabset contains all [Tabs](#tab) that exist in IMLUI, however, by default only the [Home Tab](#home) is visible. Both, Navbar and Footer contain links, which, whenever clicked, hide the currently displayed Tab and instead make the linked Tab visible. Whenever a new Tab becomes visible, the Breadcrumbbar is updated automatically, to reflect the current position of the active element in the Navbar.
 
 ## Tabset
 

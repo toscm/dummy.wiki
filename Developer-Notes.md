@@ -1,10 +1,4 @@
-## Table of Contents <!-- omit in toc -->
-
-- [How to submit to CRAN](#how-to-submit-to-cran)
-- [Shiny bugfix/workaround: Autoreload for Packages](#shiny-bugfixworkaround-autoreload-for-packages)
-- [Best practices for Testing](#best-practices-for-testing)
-
-## How to submit to CRAN
+# How to submit to CRAN
 
 According to <https://r-pkgs.org/release.html> the following steps are necessary
 
@@ -21,7 +15,7 @@ devtools::release() # Builds, tests and submits the package to CRAN.
 # Manual submission can be done at: https://cran.r-project.org/submit.html
 ```
 
-## Shiny bugfix/workaround: Autoreload for Packages
+# Shiny bugfix/workaround: Autoreload for Packages
 
 __The goal__: enable the autoreload feature of shiny, so we can see changes in our code immediately. However, autoreload only works if `shiny::runApp` is called with an actual directory as first argument (not an object of class `shiny.appobj`). This is necessary, so shiny can watch the directory for file changes and in return restart the session (and resource the files).
 
@@ -67,7 +61,7 @@ Detailed Code analysis: the following describes what happens, when `shiny::runAp
 
 __Solution__: we need to replace the function `cachedFuncWithFile` with a function that not only monitors `app.R` for changes but all files in the package folder (with a relevant extension). We can have a look at the source code of `shiny::initAutoReloadMonitor` (file "shiny.app.R") for inspiration.
 
-## Best practices for Testing
+# Best practices for Testing
 
 1. Important: whenever feasible, use mock functions to create testcases:
 <https://cran.r-project.org/web/packages/mockery/vignettes/mocks-and-testthat.html>.
