@@ -14,7 +14,7 @@ Congratulations! Now imlui is served on port 8080 of your local PC. That means, 
 
 ### Host via Shinysever
 
-🛠️TODO (for rough instruction see [[Technologies#Shinyserver]])
+🛠️TODO (for rough instruction see [Technologies > Shinyserver > Host apps from HOME](Technologies#host-apps-from-home))
 
 ## Autostart on Windows
 
