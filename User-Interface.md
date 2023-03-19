@@ -1,10 +1,10 @@
 # Layout
 
-IMLUI's UI is build from 4 main components: a [Navbar], a [Tabset], a [Breadcrumbbar] and a [Footer]. Those components are arranged in the following structure:
+IMLUI's UI is build from 4 main components: a [[#Navbar]], a [[#Tabset]], a [[#Breadcrumbbar]] and a [[#Footer]]. Those components are arranged in the following structure:
 
 <a href="img/UI_Layout.excalidraw.svg"><img src="img/UI_Layout.excalidraw.svg" height="200px"></a>
 
-The Tabset contains all [Tabs] that exist in IMLUI, however, by default only the Home-Tab is visible. Both, [Navbar] and Footer contain links, which, whenever clicked, hide the currently displayed Tab and instead make the linked Tab visible. Whenever a new Tab becomes visible, the Breadcrumbbar is updated automatically, to reflect the current position of the active element of the Navbar.
+The Tabset contains all [Tabs](#tab) that exist in IMLUI, however, by default only the [Home Tab](#home) is visible. Both, Navbar and Footer contain links, which, whenever clicked, hide the currently displayed Tab and instead make the linked Tab visible. Whenever a new Tab becomes visible, the Breadcrumbbar is updated automatically, to reflect the current position of the active element of the Navbar.
 
 ## Tabset<!-- omit in toc -->
 
@@ -30,14 +30,14 @@ The Tabset contains all [Tabs] that exist in IMLUI, however, by default only the
 
 Ideas for Home Tab Content:
 
-- Carousel of DLBCL, machine learning, etc. and overlay text "Predict, Compare, Explain - use machine learning methods to make prediction for DLBLC. Accompanied with intuitive visualizations and explanations". Figure caption should contain links to "Predict", "Compare", "Explain".
-- Page Header with
-  - a tagline (h1): "Making machine learning interpretable"
-  - a welcome blurb (h2), i.e., a terse description of the site, displayed in a prominent block on the Home page: "imlui provides a graphical user interface to apply and explain machine learning methods to diffuse large b-cell (DLBCL) data"
-  - learn more content, i.e., multiple images or videos with short texts like
-    - VID: "Short introduction video explaining how to get the most out of the IML UI for DLBCL."
-    - IMG: "Multiple models on the same set of samples."
-    - IMG: "New samples. Choose from more than 15 different models published from 1998-2022."
+1. Carousel of DLBCL, machine learning, etc. and overlay text "Predict, Compare, Explain - use machine learning methods to make prediction for DLBLC. Accompanied with intuitive visualizations and explanations". Figure caption should contain links to "Predict", "Compare", "Explain".
+2. Page Header with
+   1. a tagline (h1): "Making machine learning interpretable"
+   2. a welcome blurb (h2), i.e., a terse description of the site, displayed in a prominent block on the Home page: "imlui provides a graphical user interface to apply and explain machine learning methods to diffuse large b-cell (DLBCL) data"
+   3. learn more content, i.e., multiple images or videos with short texts like
+      1. VID: "Short introduction video explaining how to get the most out of the IML UI for DLBCL."
+      2. IMG: "Multiple models on the same set of samples."
+      3. IMG: "New samples. Choose from more than 15 different models published from 1998-2022."
 
 # Principles
 
@@ -59,7 +59,7 @@ All principles stated below are inspired by the book "Don't make me think" from 
 6. Text should be formatted to support scanning, i.e.
    1. Plenty of headings should be used
    2. Headings should should use huge size differences and should be much closer to the section they introduce than to the section they follow.
-   3. Long paragraphs ("wall of words") shouldbe avoided
+   3. Long paragraphs ("wall of words") should be avoided
    4. Listings should be used wherever possible
    5. Key terms can be highlighted (sparingly)
 7. Help Icons should be added to every input element
