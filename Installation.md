@@ -14,11 +14,11 @@ For details on how to start the IMLUI webapp after Installation see [[Usage]].
 
 # Dependencies
 
-Installation of imlui requires a minimal set of libraries to be available on your system. The names of the required libraries depend on the used package manager. Below you can see a list of supported package managers, together with some example operating systems, that use the respective package managers by default:
+Installation of imlui on Linux and MacOS requires a set of libraries to be available on your system. The names of the required libraries depend on the used package manager. Below you can see a list of supported package managers, together with some example operating systems, that use the respective package managers by default:
 
  * deb: Debian, Ubuntu, Mint
- * rpm: Fedora, EPEL, Amazon Linux
- * brew: OSX
+ * rpm: Fedora, Amazon Linux
+ * brew: MacOS
 
 The required set of installation commands for each package manager is shown in the following:
 
