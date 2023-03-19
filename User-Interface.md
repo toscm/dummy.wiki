@@ -41,15 +41,15 @@ Ideas for Home Tab Content:
 
 # Principles
 
-There is one guiding principle, directly taken from [Krug, 2014], that was used while designing the user interface provided by IMLUI, which is
+There is one guiding principle, directly taken from [Krug, 2014](References#krug-2014), that was used while designing the user interface provided by IMLUI, which is
 
 *The webapp should be self-explanatory and intuitive to use, i.e. users should understand the purpose of the app and each component in it without having to think about it.*
 
-This single principle can be refined into a set of more specialized, directly applicable princpls, wich are stated in section [Krug Principles]:
+This single principle can be refined into a set of more specialized, directly applicable princpls, wich are stated in section [Krug Principles](#krug-principles):
 
 ## Krug Principles
 
-All principles stated below are inspired by the book "Don't make me think" from [Krug, 2014]. A selection of particularly interesting statements is listed additionally as direct quotes in section [Krug Quotes].
+All principles stated below are inspired by the book "Don't make me think" from [Krug, 2014](References#krug-2014). A selection of particularly interesting statements is listed additionally as direct quotes in section [Krug Quotes](#krug-quotes).
 
 1. Elements should use standardized appearances whenever possible
 2. Names should be simple and concise
@@ -74,7 +74,7 @@ All principles stated below are inspired by the book "Don't make me think" from 
 
 ## Krug Quotes
 
-Below you can find a selection of interesting statements from [Krug, 2014]. Direct quotes are denoted by *italic text*.
+Below you can find a selection of interesting statements from [Krug, 2014](References#krug-2014). Direct quotes are denoted by *italic text*.
 
 1. *[...] as far as is humanly possible, when I look at a Web page it should be self-evident. Obvious. Self-explanatory. I should be able to "get it" - what it is and how to use it - without expending any effort thinking about it.*
 2. Things to avoid are:
