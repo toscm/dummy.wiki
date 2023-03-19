@@ -1,24 +1,10 @@
-## Table of Contents <!-- omit in toc -->
+# Start the web app
 
-- [Start the web app](#start-the-web-app)
-- [Connect to Web App](#connect-to-web-app)
-- [Load Landing page](#load-landing-page)
-- [Login via UID and PW](#login-via-uid-and-pw)
-- [Login via UID and PW](#login-via-uid-and-pw-1)
-- [Login via OAuth2.0](#login-via-oauth20)
-- [Visualize Datasets](#visualize-datasets)
-- [Upload new Data](#upload-new-data)
-- [Configure User Settings](#configure-user-settings)
-- [Configure App Settings](#configure-app-settings)
-- [Logout](#logout)
-
-## Start the web app
-
-### Preconditions <!-- omit in toc -->
+## Preconditions
 
 none
 
-### Required steps <!-- omit in toc -->
+## Required steps
 
 * [Root-User-R] connects to [Host-Machine]
 * [Root-User-R] creates and/or configures [Config-File]
@@ -39,7 +25,7 @@ none
 
 At this point both, [R] and [HTTPUV] remain in an endless loop until an event occurs, e.g., a [Browser-B] connects to [Web-Socket] and pushes a message to [Web-Socket].
 
-### Test scenarios <!-- omit in toc -->
+## Test scenarios
 
 Try every combination of A and B, where
 
@@ -53,13 +39,13 @@ Try every combination of A and B, where
   * empty database
   * missing database
 
-## Connect to Web App
+# Connect to Web App
 
-### Preconditions <!-- omit in toc -->
+## Preconditions
 
 * App is started (as described in usecase [[#Start the web app]])
 
-### Required steps <!-- omit in toc -->
+## Required steps
 
 * [User-U] enters the IP address or the domain name of the imlui website in the address bar of [Browser-B]
 * [Browser-B] sends HTTP GET request `web_app_html=?` to [HTTPUV]
@@ -82,14 +68,14 @@ Try every combination of A and B, where
   * [R] reads objects `db` and `sctr` from `penv` and increments `penv$sctr` by one (`server`)
   * [R] initializes the following vars inside `ses`: `input`, `output`, `session`, `db`, `browser`, `const`, `rv`, `r`, `hndl` (`server`)
 
-## Load Landing page
+# Load Landing page
 
-### Preconditions <!-- omit in toc -->
+## Preconditions
 
 * App is started (as described in usecase [[#Start the web app]]).
 * A user connected to the web app, as described in usecase [[#Connect to Web App]].
 
-### Required Steps <!-- omit in toc -->
+## Required Steps
 
 * CONCURRENT 1
   * [Browser-B] pushes value of cookie `login_jscookie` onto __WEB_SOCKET__, i.e. `input$login_jscookie <- <value>`
@@ -120,39 +106,39 @@ Try every combination of A and B, where
 
 **🛠️TODO**
 
-## Login via UID and PW
+# Login via UID and PW
 
-### Preconditions <!-- omit in toc -->
+## Preconditions
 
 * App is started (as described in usecase [Start the web app](#start-the-web-app)).
 * A user connected to the web app, as described in usecase [Connect to Web App](#connect-to-web-app)
 * Landing Page has loaded
 
-## Login via UID and PW
+# Login via UID and PW
 
 **🛠️TODO**
 
-## Login via OAuth2.0
+# Login via OAuth2.0
 
 **🛠️TODO**
 
-## Visualize Datasets
+# Visualize Datasets
 
 **🛠️TODO**
 
-## Upload new Data
+# Upload new Data
 
 **🛠️TODO**
 
-## Configure User Settings
+# Configure User Settings
 
 **🛠️TODO**
 
-## Configure App Settings
+# Configure App Settings
 
 **🛠️TODO**
 
-## Logout
+# Logout
 
 **🛠️TODO**
 

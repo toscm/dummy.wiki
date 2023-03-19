@@ -4,7 +4,7 @@ IMLUI is an R package that makes it possible to share your datasets and/or stati
 
 Some of the cool features that IMLUI provides are:
 
-* [Responsive design](Layout), i.e. it works on mobile devices as well as on traditional monitors.
+* [Responsive design](User-Interface), i.e. it works on mobile devices as well as on traditional monitors.
 * Fast response times due to process wide caching of models and datasets
 * Possibility to handle [[Authentication]] through 3rd party Identity providers
 * Fine grained [permission system](Authentication#external-user-authorization) for models, datasets, pages and methods

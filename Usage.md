@@ -1,4 +1,4 @@
-## Get started
+# Getting started
 
 The easiest way to start imlui is by entering the following command in a R session:
 
@@ -8,22 +8,14 @@ imlui::serve_web_app()
 
 Congratulations! Now imlui is served on port 8080 of your local PC. That means, you can access it via URL <http://localhost:8080>. However, right now, the website can only be accessed from you local machine and as soon as you close the R session, the site won't be served any more. Read on for information on how to improve those things.
 
+# Autostart IMLUI on System Startup
 
-## Go online
+## Autostart on Linux and MacOS
 
-```R
-library(imlui)
-# Option 1 (directly starts a webserver)
-# Option 2 (returns a shinyApp object that can be used with shinyserver)
-imlui::serve_web_app(port=8080, Config-File=NULL, config_dir=NULL)
-```
+### Host via Shinysever
 
-## Autostart
+🛠️TODO (for rough instruction see [[Technologies#Shinyserver]])
 
-### Autostart on Linux and MacOS
-
-🛠️TODO
-
-### Autostart on Windows
+## Autostart on Windows
 
 🛠️TODO

@@ -2,38 +2,6 @@
 
 **🛠️TODO**: generate this whole file completely automatically from code.
 
-## Table of Contents <!-- omit in toc -->
-
-- [app](#app)
-- [browser](#browser)
-- [cli](#cli)
-- [config](#config)
-- [db](#db)
-- [dyn](#dyn)
-- [hndl](#hndl)
-  - [hndl\_\_sys](#hndl__sys)
-  - [hndl\_\_oauth](#hndl__oauth)
-  - [hndl\_\_btn](#hndl__btn)
-  - [hndl\_\_sc](#hndl__sc)
-- [html](#html)
-  - [html\_\_navbar](#html__navbar)
-- [init](#init)
-  - [init\_\_hndl](#init__hndl)
-  - [init\_\_rs](#init__rs)
-- [plot](#plot)
-- [render](#render)
-- [s3](#s3)
-- [ui](#ui)
-- [ui\_\_navbar](#ui__navbar)
-  - [ui\_\_navbar\_\_item](#ui__navbar__item)
-  - [ui\_\_navbar\_\_menu](#ui__navbar__menu)
-  - [ui\_\_tab](#ui__tab)
-  - [ui\_\_tab\_\_models](#ui__tab__models)
-  - [ui\_\_tab\_\_settings](#ui__tab__settings)
-  - [ui\_\_tab\_\_user](#ui__tab__user)
-  - [ui\_\_tab\_datasets](#ui__tab_datasets)
-- [util](#util)
-
 ## app
 
 ## browser
